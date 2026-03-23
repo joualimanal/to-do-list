@@ -1,6 +1,6 @@
 # Modern ToDo List
 
-A simple, beautiful, and modern To-Do List application built with a single HTML file containing HTML, CSS, and JavaScript. 
+A simple, beautiful, and modern To-Do List application built with HTML, CSS, and JavaScript.
 
 ## Features
 
