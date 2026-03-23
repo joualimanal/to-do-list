@@ -13,7 +13,7 @@ A simple, beautiful, and modern To-Do List application built with a single HTML 
 
 ## Getting Started
 
-Since this project consists of a single HTML file, getting started is extremely simple:
+Getting started is extremely simple:
 
 1. Clone or download this repository.
 2. Open `fich.html` in any modern web browser (Chrome, Firefox, Safari, Edge, etc.).
